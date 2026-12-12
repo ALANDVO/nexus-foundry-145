@@ -10,7 +10,7 @@ bg-mode
 
 ### bg-mode — Background Mode to prevent stealing focus
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - New tabs opened with --background flag open in background without activating target
