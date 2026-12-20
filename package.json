@@ -7,11 +7,15 @@
     "start": "node src/cli.js",
     "test": "node test/chrome.test.js"
   },
-  "keywords": ["browser", "automation", "ai"],
+  "keywords": [
+    "browser",
+    "automation",
+    "ai"
+  ],
   "author": "Alan Vo <alanvo@gmail.com>",
   "license": "Apache-2.0",
   "dependencies": {
-    "chrome-remote-interface": "latest",
+    "chrome-remote-interface": "^0.34.0",
     "yargs": "latest"
   }
 }
