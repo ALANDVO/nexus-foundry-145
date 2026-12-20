@@ -1,24 +1,18 @@
 # Changelog
 
-## 1.4.0 — work-in-progress checkpoint
+## 1.5.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
 
-## 1.3.0 — work-in-progress checkpoint
+# CHANGELOG
 
-Partial code published for continued development. Known issues: STATUS.md.
+## 1.4.0
 
-## 1.2.0 — work-in-progress checkpoint
-
-Partial code published for continued development. Known issues: STATUS.md.
-
-## 1.1.0 — work-in-progress checkpoint
-
-Partial code published for continued development. Known issues: STATUS.md.
-
-## 1.0.0 — work-in-progress checkpoint
-
-Partial code published for continued development. Known issues: STATUS.md.
+- Background mode (`--background` / `AGENT_BROWSER_BACKGROUND` env var)
+  - New tabs open in background without activating via `Target.createTarget` `background: true`
+  - Tab switches skip `Page.bringToFront` to preserve user's current view
+  - Navigation skips `Page.bringToFront` after navigation
+  - Auto-connect respects flag for initial fresh tab
 
 ---
 
